@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Block access to admin areas (if any)
+Disallow: /admin/
+Disallow: /private/
+
+# Allow access to CSS, JS, and images
+Allow: /css/
+Allow: /js/
+Allow: /images/
+
+# Google Site Verification
+Allow: /google37381c4f7943209a.html
+
+# Sitemap location
+Sitemap: https://www.mohaafinestcurtains.co.ke/sitemap.xml
